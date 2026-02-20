@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Inventario.Views.LoginPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:mct="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+    xmlns:fa="clr-namespace:UraniumUI.Icons.FontAwesome;assembly=UraniumUI.Icons.FontAwesome"
+
+    Title="LoginPage">
+    <Grid RowDefinitions="Auto,*">
+        <Grid
+            Grid.Row="0"
+            BackgroundColor="#005827"
+            ColumnDefinitions="*,Auto,Auto"
+            ColumnSpacing="2"
+            HorizontalOptions="Fill">
+            <Button
+                Grid.Column="1"
+                CornerRadius="0"
+                Padding="0"
+                BackgroundColor="Transparent"
+                HeightRequest="25" 
+                WidthRequest="35">
+                <Button.ImageSource>
+                    <FontImageSource FontFamily="FASolid" Size="17" Glyph="{x:Static fa:Solid.WindowMinimize}" />
+                </Button.ImageSource>
+                <!--<VisualStateManager.VisualStateGroups>
+                    <VisualStateGroup Name="CommonStates">
+                        <VisualState Name="Normal" />
+                        <VisualState Name="PointerOver">
+                            <VisualState.Setters>
+                                <Setter Property="Background" Value="Red" />
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup>
+                </VisualStateManager.VisualStateGroups>-->
+            </Button>
+            <Button Grid.Column="2" HeightRequest="25" WidthRequest="35" Padding="0" BackgroundColor="Transparent">
+                <Button.ImageSource>
+                    <FontImageSource FontFamily="FASolid" Size="17" Glyph="{x:Static fa:Solid.Xmark}"/>
+                </Button.ImageSource>
+            </Button>
+        </Grid>
+        <Grid Grid.Row="1" BackgroundColor="#CDF2B9" HorizontalOptions="Fill" Padding="10">
+            <Grid RowDefinitions="Auto,Auto,*">
+                <Border Grid.Row="0" HeightRequest="120" WidthRequest="120" BackgroundColor="Green" VerticalOptions="Start">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="60"/>
+                    </Border.StrokeShape>
+                    <Image HeightRequest="50" WidthRequest="50" VerticalOptions="Start" />
+                </Border>
+                <Label Grid.Row="1" Text="¡Bienvenido!" HorizontalTextAlignment="Center" FontSize="22" FontAttributes="Bold"/>
+                
+            </Grid>
+        </Grid>
+    </Grid>
+</ContentPage>
